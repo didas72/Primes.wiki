@@ -2,17 +2,25 @@
 
 <table>
 <tbody>
+<tr>
+<td><a href="#knownprimesresourcefile">KnownPrimesResourceFile</a></td>
+</tr>
 </tbody>
 </table>
 
-### Primes.Common.Files.KnownPrimesResourceFile.Deserialize(path, file)
 
-Reads a <a href="#primes.common.files.knownprimesresourcefile">Primes.Common.Files.KnownPrimesResourceFile</a> from a file.
+## KnownPrimesResourceFile
+
+Memory representation of a KnownPrimesResource file. Provides several methods for creating, serializing and deserializing files.
+
+### Deserialize(path, file)
+
+Reads a <a href="#knownprimesresourcefile">KnownPrimesResourceFile</a> from a file.
 
 | Name | Description |
 | ---- | ----------- |
 | path | *System.String*<br>Path of the file to read from. |
-| file | *Primes.Common.Files.KnownPrimesResourceFile@*<br><a href="#primes.common.files.knownprimesresourcefile">Primes.Common.Files.KnownPrimesResourceFile</a> read from the given path. |
+| file | *Primes.Common.Files.KnownPrimesResourceFile@*<br><a href="#knownprimesresourcefile">KnownPrimesResourceFile</a> read from the given path. |
 
 *System.ArgumentException:* 
 
@@ -32,21 +40,21 @@ Reads a <a href="#primes.common.files.knownprimesresourcefile">Primes.Common.Fil
 
 *System.Security.SecurityException:* 
 
-### Primes.Common.Files.KnownPrimesResourceFile.GenerateKnownPrimesResourceFromJobs(jobs)
+### GenerateKnownPrimesResourceFromJobs(jobs)
 
-Generates a <a href="#primes.common.files.knownprimesresourcefile">Primes.Common.Files.KnownPrimesResourceFile</a> from an array of <a href="#primes.common.files.primejob">Primes.Common.Files.PrimeJob</a>s.
+Generates a <a href="#knownprimesresourcefile">KnownPrimesResourceFile</a> from an array of <a href="#primejob">PrimeJob</a>s.
 
 | Name | Description |
 | ---- | ----------- |
-| jobs | *Primes.Common.Files.PrimeJob[]*<br>The jobs to be used to generate the <a href="#primes.common.files.knownprimesresourcefile">Primes.Common.Files.KnownPrimesResourceFile</a>. |
+| jobs | *Primes.Common.Files.PrimeJob[]*<br>The jobs to be used to generate the <a href="#knownprimesresourcefile">KnownPrimesResourceFile</a>. |
 
 #### Returns
 
-<a href="#primes.common.files.knownprimesresourcefile">Primes.Common.Files.KnownPrimesResourceFile</a> with the primes from the given <a href="#primes.common.files.primejob">Primes.Common.Files.PrimeJob</a> array.
+<a href="#knownprimesresourcefile">KnownPrimesResourceFile</a> with the primes from the given <a href="#primejob">PrimeJob</a> array.
 
-### Primes.Common.Files.KnownPrimesResourceFile.Serialize(path)
+### Serialize(path)
 
-Writes a <a href="#primes.common.files.knownprimesresourcefile">Primes.Common.Files.KnownPrimesResourceFile</a> to a file.
+Writes a <a href="#knownprimesresourcefile">KnownPrimesResourceFile</a> to a file.
 
 | Name | Description |
 | ---- | ----------- |
@@ -72,11 +80,11 @@ Writes a <a href="#primes.common.files.knownprimesresourcefile">Primes.Common.Fi
 
 ### Primes.Common.Files.PrimeJob.CheckJob(job, cleanDuplicates, message)
 
-Checks if a <a href="#primes.common.files.primejob">Primes.Common.Files.PrimeJob</a> passes basic integrity tests.
+Checks if a <a href="#primejob">PrimeJob</a> passes basic integrity tests.
 
 | Name | Description |
 | ---- | ----------- |
-| job | *Primes.Common.Files.PrimeJob@*<br>A reference to the <a href="#primes.common.files.primejob">Primes.Common.Files.PrimeJob</a> to be checked. |
+| job | *Primes.Common.Files.PrimeJob@*<br>A reference to the <a href="#primejob">PrimeJob</a> to be checked. |
 | cleanDuplicates | *System.Boolean*<br>Wether or not to remove duplicated values. (true = remove duplicates) |
 | message | *System.String@*<br>A string containing the check log. |
 
@@ -90,7 +98,7 @@ This method will check for: parity (except for number 2), order, duplicated valu
 
 ### Primes.Common.Files.PrimeJob.CheckJobsInFolder(path, good, bad)
 
-Checks all <a href="#primes.common.files.primejob">Primes.Common.Files.PrimeJob</a> files in a directory (and subdirectories) against basic integrity tests.
+Checks all <a href="#primejob">PrimeJob</a> files in a directory (and subdirectories) against basic integrity tests.
 
 | Name | Description |
 | ---- | ----------- |
@@ -100,7 +108,7 @@ Checks all <a href="#primes.common.files.primejob">Primes.Common.Files.PrimeJob<
 
 ### Primes.Common.Files.PrimeJob.CleanJobsInFolder(path, good, bad)
 
-Checks and cleans all <a href="#primes.common.files.primejob">Primes.Common.Files.PrimeJob</a> files in a directory (and subdirectories) against basic integrity tests, removing any duplicated values.
+Checks and cleans all <a href="#primejob">PrimeJob</a> files in a directory (and subdirectories) against basic integrity tests, removing any duplicated values.
 
 | Name | Description |
 | ---- | ----------- |
@@ -110,7 +118,7 @@ Checks and cleans all <a href="#primes.common.files.primejob">Primes.Common.File
 
 ### Primes.Common.Files.PrimeJob.Deserialize(path)
 
-Reads a <a href="#primes.common.files.primejob">Primes.Common.Files.PrimeJob</a> from a file.
+Reads a <a href="#primejob">PrimeJob</a> from a file.
 
 | Name | Description |
 | ---- | ----------- |
@@ -118,9 +126,9 @@ Reads a <a href="#primes.common.files.primejob">Primes.Common.Files.PrimeJob</a>
 
 #### Returns
 
-<a href="#primes.common.files.primejob">Primes.Common.Files.PrimeJob</a> read from the given path.
+<a href="#primejob">PrimeJob</a> read from the given path.
 
-*Primes.Common.Files.PrimeJob.IncompatibleVersionException:* Thrown when attempting to deserialize a <a href="#primes.common.files.primejob">Primes.Common.Files.PrimeJob</a> of an incompatible version.
+*PrimeJob.IncompatibleVersionException:* Thrown when attempting to deserialize a <a href="#primejob">PrimeJob</a> of an incompatible version.
 
 *System.ArgumentException:* 
 
@@ -142,7 +150,7 @@ Reads a <a href="#primes.common.files.primejob">Primes.Common.Files.PrimeJob</a>
 
 ### Primes.Common.Files.PrimeJob.GenerateJobs(start, countPerJob, jobCount, startingBatch, jobsPerBatch)
 
-Generates a <a href="#primes.common.files.primejob">Primes.Common.Files.PrimeJob</a> array from the given arguments.
+Generates a <a href="#primejob">PrimeJob</a> array from the given arguments.
 
 | Name | Description |
 | ---- | ----------- |
@@ -154,13 +162,13 @@ Generates a <a href="#primes.common.files.primejob">Primes.Common.Files.PrimeJob
 
 #### Returns
 
-<a href="#primes.common.files.primejob">Primes.Common.Files.PrimeJob</a> array containing the generated jobs.
+<a href="#primejob">PrimeJob</a> array containing the generated jobs.
 
 *System.ArgumentException:* Thrown when jobsPerBatch is smaller than one.
 
 ### Primes.Common.Files.PrimeJob.PeekStatusFromFile(path)
 
-Checks what the status of a certain <a href="#primes.common.files.primejob">Primes.Common.Files.PrimeJob</a> file is.
+Checks what the status of a certain <a href="#primejob">PrimeJob</a> file is.
 
 | Name | Description |
 | ---- | ----------- |
@@ -168,9 +176,9 @@ Checks what the status of a certain <a href="#primes.common.files.primejob">Prim
 
 #### Returns
 
-<a href="#primes.common.files.primejob.status">Primes.Common.Files.PrimeJob.Status</a> representing the status of the checked <a href="#primes.common.files.primejob">Primes.Common.Files.PrimeJob</a> file.
+<a href="#primejob.status">PrimeJob.Status</a> representing the status of the checked <a href="#primejob">PrimeJob</a> file.
 
-*Primes.Common.Files.PrimeJob.IncompatibleVersionException:* Thrown when attempting to peek status from a <a href="#primes.common.files.primejob">Primes.Common.Files.PrimeJob</a> of an incompatible version.
+*PrimeJob.IncompatibleVersionException:* Thrown when attempting to peek status from a <a href="#primejob">PrimeJob</a> of an incompatible version.
 
 *System.ArgumentException:* 
 
@@ -192,13 +200,13 @@ Checks what the status of a certain <a href="#primes.common.files.primejob">Prim
 
 ### Primes.Common.Files.PrimeJob.Serialize(path)
 
-Writes a <a href="#primes.common.files.primejob">Primes.Common.Files.PrimeJob</a> to a file.
+Writes a <a href="#primejob">PrimeJob</a> to a file.
 
 | Name | Description |
 | ---- | ----------- |
 | path | *System.String*<br>The path to write to. |
 
-*Primes.Common.Files.PrimeJob.IncompatibleVersionException:* Thrown when attempting to write a <a href="#primes.common.files.primejob">Primes.Common.Files.PrimeJob</a> of an incompatible version.
+*PrimeJob.IncompatibleVersionException:* Thrown when attempting to write a <a href="#primejob">PrimeJob</a> of an incompatible version.
 
 *System.ArgumentException:* 
 
